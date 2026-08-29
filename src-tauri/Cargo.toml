@@ -1,0 +1,14 @@
+[package]
+name = "ie-browser"
+version = "0.1.0"
+edition = "2024"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+ie-browser-core = { path = "..", features = ["tauri"] }
+tauri = { version = "2", features = ["unstable"] }
+dirs = "6"
+webview2-com = "0.38.2"
+windows = "0.61"
